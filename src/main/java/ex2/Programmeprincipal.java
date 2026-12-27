@@ -3,7 +3,6 @@ public class Programmeprincipal {
     public static void main(String[] args) {
 
         // Création des objets
-
         Voiture voiture = new Voiture(
                 "Voiture",
                 150000,
@@ -28,16 +27,25 @@ public class Programmeprincipal {
         // Tableau polymorphique
         Vehicule[] vehicules = {voiture, moto, avion};
 
-        // Parcours du tableau
+        System.out.println("PRESENTATION DES VEHICULES");
+        System.out.println("------------------------------");
+
+        int numero = 1;
+
         for (Vehicule v : vehicules) {
 
-            System.out.println("\n==============================");
+            System.out.println("\nVéhicule n°" + numero);
+            System.out.println("------------------------------");
 
-            // Affichage du son spécifique
+            System.out.println("Informations :");
+            v.afficherInformations();
+
+            System.out.print("Son émis : ");
             v.emettreSon();
 
-            // Affichage des informations
-            v.afficherInformations();
+            numero++;
         }
+
+        System.out.println("\nFin de la présentation.");
     }
 }

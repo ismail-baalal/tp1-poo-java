@@ -24,7 +24,7 @@ public class Application {
                 201
         );
 
-        // Création d'un livre écrit par cet auteur
+        // Création d'un livre
         Livre livre1 = new Livre(
                 123456,
                 "La Boîte à merveilles",
@@ -32,10 +32,17 @@ public class Application {
         );
 
         // Affichage des informations
-        System.out.println("===== INFORMATIONS ADHERENT =====");
+        System.out.println("GESTION DE LA BIBLIOTHEQUE");
+        System.out.println("------------------------------");
+
+        System.out.println("\nInformations de l'adhérent");
+        System.out.println("------------------------------");
         System.out.println(adherent1);
 
-        System.out.println("\n===== INFORMATIONS LIVRE =====");
+        System.out.println("\nInformations du livre");
+        System.out.println("------------------------------");
         System.out.println(livre1);
+
+        System.out.println("\nFin de la présentation.");
     }
 }
